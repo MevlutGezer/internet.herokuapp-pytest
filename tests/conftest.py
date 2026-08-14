@@ -24,7 +24,7 @@ def driver(config):
     driver.maximize_window()
     driver.implicitly_wait(10)
     yield driver
-    driver.quit()        
+    driver.quit()       
 
 
         
